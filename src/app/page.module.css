@@ -1,0 +1,75 @@
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: bold;
+  color: #2c2c2c;
+}
+
+.dropzone {
+  border: 2px dashed #6a6a6a;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  cursor: pointer;
+  margin-bottom: 20px;
+  background: #fafafa;
+  transition: 0.3s ease-in-out;
+}
+
+.dropzone:hover {
+  border-color: #2f6bff;
+  background: #f3f6ff;
+}
+
+.preview {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.fileInput {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.button {
+  width: 100%;
+  padding: 14px;
+  background: #2f6bff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.button:hover {
+  background: #1749d2;
+}
+
+.resultBox {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f4f7fa;
+  border: 1px solid #ccc;
+}
+
+.resultBox pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 14px;
+}
